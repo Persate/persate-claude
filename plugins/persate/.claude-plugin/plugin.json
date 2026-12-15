@@ -1,0 +1,21 @@
+{
+  "name": "persate",
+  "displayName": "Persate",
+  "version": "0.4.0",
+  "description": "Research Polish public affairs and EU law with sources. Compare bills, verify statements, analyse workspace tables and prepare briefs. Manage alerts and team settings with permission.",
+  "author": {
+    "name": "Persate",
+    "url": "https://persate.com"
+  },
+  "homepage": "https://persate.com",
+  "privacyPolicyUrl": "https://persate.com/documents/privacy-policy",
+  "license": "Proprietary",
+  "keywords": [
+    "legislation",
+    "public-affairs",
+    "parliament",
+    "poland",
+    "research"
+  ],
+  "repository": "https://github.com/Persate/persate-claude"
+}

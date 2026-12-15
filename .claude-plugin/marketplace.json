@@ -1,0 +1,16 @@
+{
+  "name": "persate-claude",
+  "owner": {
+    "name": "Persate"
+  },
+  "metadata": {
+    "description": "Polish legislation and public affairs with Persate."
+  },
+  "plugins": [
+    {
+      "name": "persate",
+      "source": "./plugins/persate",
+      "description": "Research Polish public affairs and EU law with sources. Compare bills, verify statements, analyse workspace tables and prepare briefs. Manage alerts and team settings with permission."
+    }
+  ]
+}
