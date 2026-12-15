@@ -10,6 +10,8 @@ Claude writes the response in your chat. If you request a cohort study, Persate 
 
 A study requires your organization's permission and write access. Assessments can incur charges for your organization. Check the scope before starting and keep confidential information out of study questions and context.
 
+If your organization enables AI processing for alert rules, saving a semantic rule can send its name, subjects and conditions to OpenAI and use part of the organization’s quota. Keep confidential details out of those fields.
+
 ## Install in Claude Code
 
 Run this in Claude Code.

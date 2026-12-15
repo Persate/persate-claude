@@ -1,9 +1,13 @@
 ---
-name: alerts
-description: Review and manage the user's Persate alerts. List alerts, show what fired recently and why, create an alert for a subject, person, organization, government draft or parliamentary question, edit or pause an alert, or delete one. Use when the user asks "what are my alerts", "what matched", "set up monitoring for...", "powiadamiaj mnie o...", "wstrzymaj alert" or "usuń alert".
+name: tracker
+description: "Tracker (Monitorowanie). Check the user’s alerts and recent matches. Create, edit, pause, resume or delete an alert on explicit request. Use for ustaw monitorowanie, powiadamiaj mnie, co wykrył alert, wstrzymaj alert or usuń alert. Use Legislation for the current stage of a bill."
 ---
 
-# Alerts
+# Tracker
+
+Open Tracker (Monitorowanie) in Persate to see alerts. The consent screen calls this area Alerts (Alerty).
+
+Before saving a new or changed semantic rule, explain that the AI provider may receive the alert name, subjects and conditions. When enabled, this processing can use the organization's quota. Keep confidential details out of those fields.
 
 ## Review
 
@@ -19,11 +23,11 @@ description: Review and manage the user's Persate alerts. List alerts, show what
    - A post found in Media. Ask which subject, person or organization to follow. Preserve the post link as context. A post by itself is not a monitoring rule.
    - A broader subject or a named act. Preview candidates with `alerts_rcl_watchlist` or `alerts_discovery_preview`. Use `alerts_create_alert` in deep mode for a draft. Show the proposed scope and exclusions. Save a reviewed, executable rule only if one is available. If a valid rule needs the Persate alert editor, explain what remains and give the user a concise draft for the editor.
 3. Keep alerts private unless the user asks to share them with named groups. Never pass an existing alert ID to create a new alert. In commit mode it overwrites that alert.
-4. Verify the saved alert by its returned ID. Distinguish an existing tracker from a new one. On `alert_rule_required` or `alert_rule_review_required` nothing was saved. Explain the missing rule or show the proposal for review. Do not retry the same input.
+4. Verify the saved alert by its returned ID. Distinguish an existing alert from a new one. On `alert_rule_required` or `alert_rule_review_required` nothing was saved. Explain the missing rule or show the proposal for review. Do not retry the same input.
 
 ## Edit, pause, delete
 
-- Edit or pause with `alerts_update_alert`, sending only the fields that change (`status` false pauses, true resumes).
+- Edit or pause with `alerts_update_alert`, sending only the fields that change (`status` false pauses, true resumes). Resuming requires a valid rule. If the rule is missing, explain what the user needs to review. Read the resulting status and report when it was already set.
 - Delete with `alerts_delete_alert` only an alert the user identified. Resolve it with `alerts_list_alerts`; if more than one fits, ask which. Deleting also removes its match history.
 
 ## Changes

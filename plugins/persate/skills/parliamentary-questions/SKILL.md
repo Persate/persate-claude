@@ -1,9 +1,9 @@
 ---
 name: parliamentary-questions
-description: Find Sejm interpellations and written questions (interpelacje, zapytania poselskie) and the government's replies by subject, by MP or by the ministry asked, and report whether each is awaiting a reply, overdue or answered. Use when the user asks what MPs asked about a subject, what a minister answered, which questions an MP filed, or "interpelacje w sprawie...", "odpowiedź ministra na...".
+description: "Interpellations and questions (Interpelacje i zapytania). Find parliamentary questions and interpellations in the Sejm by topic, MP, ministry or date. Check whether an answer arrived and what it says. Use for kto złożył interpelację, odpowiedź ministra or zapytanie poselskie."
 ---
 
-# Parliamentary questions
+# Interpellations and questions
 
 ## Find questions
 

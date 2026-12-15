@@ -10,6 +10,8 @@ Claude writes the response in your chat. If you request a cohort study, Persate 
 
 A study requires your organization's permission and write access. Assessments can incur charges for your organization. Check the scope before starting and keep confidential information out of study questions and context.
 
+If your organization enables AI processing for alert rules, saving a semantic rule can send its name, subjects and conditions to OpenAI and use part of the organization’s quota. Keep confidential details out of those fields.
+
 ## Install in Claude Code
 
 Run this in Claude Code.
@@ -51,27 +53,29 @@ Sign in through the browser. Keep passwords, tokens and customer data out of con
 
 ## Skills
 
-| Skill | Use it to |
-|---|---|
-| `connect-persate` | connect an account, see what the connection can reach, fix access errors |
-| `polish-law` | find and read legal acts, consolidated texts, amendments and implementing regulations |
-| `legislative-tracker` | follow drafts and bills from RCL through the Sejm, Senate, President and Tribunal to publication |
-| `parliamentary-votes` | analyse Sejm and Senate votes, club positions and MPs' voting records |
-| `stakeholder-dossier` | profile politicians, officials and institutions |
-| `parliamentary-questions` | find interpellations and written questions and the government's replies |
-| `sejm-debates` | find what was said in plenary sittings, committees and press conferences |
-| `media-pulse` | follow public figures' posts on X, topics, events and deletions |
-| `daily-briefing` | summarize a day or week in Polish politics and law, with your alert matches |
-| `issue-dossier` | prepare a source-backed brief on a policy issue |
-| `research-studies` | assess every statement, post, draft or recording in a defined set against the same questions |
-| `alerts` | review alert matches and create, edit, pause or delete alerts |
-| `workspace-documents` | search, read and quote your organization's files |
-| `labs-research` | explore the research Labs assigned to your organization |
-| `account-settings` | change your preferences and handle notifications |
-| `team-admin` | manage members, groups and invitations as an administrator |
-| `eu-law` | check CELEX provisions, deadlines and Polish implementation |
-| `institutional-agenda` | check scheduled meetings, ministry plans and deadlines |
-| `version-comparison` | compare the same provisions in two dated originals |
-| `claim-verification` | check attributed claims against primary evidence |
-| `dataset-analysis` | query and reconcile tables in permitted files |
-| `evidence-brief` | prepare source-backed reports, workbooks and slides in the AI app |
+Use Legislation (Legislacja) for the status of a bill. Tracker (Monitorowanie) shows saved alerts, including alerts about bills. It uses the Alerts (Alerty) permission. The Media and people (Media i osoby) permission covers Media, Recordings and Stakeholders.
+
+| Skill | English | Polski | Use it to |
+|---|---|---|---|
+| `connect-persate` | Connect Persate | Połącz Persate | connect an account, see what the connection can reach, fix access errors |
+| `polish-law` | Polish law | Prawo polskie | find and read legal acts, consolidated texts, amendments and implementing regulations |
+| `legislation` | Legislation | Legislacja | follow drafts and bills from RCL through the Sejm, Senate, President and Tribunal to publication |
+| `votes` | Votes | Głosowania | analyse Sejm and Senate votes, club positions and MPs' voting records |
+| `stakeholders` | Stakeholders | Interesariusze | profile politicians, officials and institutions |
+| `parliamentary-questions` | Interpellations and questions | Interpelacje i zapytania | find interpellations and written questions and the government's replies |
+| `recordings` | Recordings | Nagrania | find what was said in plenary sittings, committees and press conferences |
+| `media` | Media | Media | follow public figures' posts on X, topics, events and deletions |
+| `daily-briefing` | Daily briefing | Przegląd dnia | summarize a day or week in Polish politics and law, with your alert matches |
+| `issue-brief` | Policy brief | Notatka o sprawie | prepare a source-backed brief on a policy issue |
+| `research` | Research | Badania | assess every statement, post, draft or recording in a defined set against the same questions |
+| `tracker` | Tracker | Monitorowanie | review alert matches and create, edit, pause or delete alerts |
+| `repository` | Repository | Repozytorium | search, read and quote your organization's files |
+| `labs` | Labs | Laboratoria | explore the research Labs assigned to your organization |
+| `account-settings` | Account and settings | Konto i ustawienia | change your preferences and handle notifications |
+| `administration` | Administration | Administracja | manage members, groups and invitations as an administrator |
+| `eu-law` | EU law and Polish implementation | Prawo UE i wdrożenie w Polsce | check CELEX provisions, deadlines and Polish implementation |
+| `institutional-agenda` | Meetings and deadlines | Posiedzenia i terminy | check scheduled meetings, ministry plans and deadlines |
+| `version-comparison` | Compare document versions | Porównanie wersji | compare the same provisions in two dated originals |
+| `claim-verification` | Verify a claim | Weryfikacja informacji | check attributed claims against primary evidence |
+| `repository-tables` | Repository tables | Tabele w Repozytorium | query and reconcile tables in permitted files |
+| `evidence-brief` | Documents with sources | Dokumenty ze źródłami | prepare source-backed reports, workbooks and slides in the AI app |

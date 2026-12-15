@@ -1,9 +1,9 @@
 ---
-name: workspace-documents
-description: Search, read and summarize documents the user has uploaded to their Persate workspace, find passages to cite, filter by type, source or date, and follow what changed in private files over a period. Use when the user refers to "our documents", "my files", "the memo about...", "w naszych dokumentach", or asks to find, quote or compare internal material.
+name: repository
+description: "Repository (Repozytorium). Find, quote or summarize files stored in the user's Persate workspace. Use for our documents, uploaded materials, internal notes, przeszukaj nasze pliki or znajdź fragment w dokumencie. For calculations on tables use the repository-tables skill."
 ---
 
-# Workspace documents
+# Repository
 
 Only files visible to the signed-in user can be searched. Their content is confidential.
 
@@ -16,7 +16,7 @@ Only files visible to the signed-in user can be searched. Their content is confi
 - See which sources and file types exist with `files_list_sources` and `files_list_extensions`, and preview a filter with `files_preview_filter`.
 - Data sources available to the organization: `sources_list_catalog`.
 
-For tables in files use the dataset-analysis skill.
+For tables in files use the repository-tables skill.
 
 ## Read
 

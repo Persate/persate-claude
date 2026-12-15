@@ -1,6 +1,6 @@
 ---
 name: eu-law
-description: Trace an EU act, article or annex by CELEX, identify directive deadlines and check which Polish laws and proposals implement it. Use for questions about transpozycja, wdrożenie dyrektywy or a consolidated EU text.
+description: "EU law and Polish implementation (Prawo UE i wdrożenie w Polsce). Find an EU act, article or annex by CELEX, check deadlines and identify Polish measures implementing it. Use for transpozycja, wdrożenie dyrektywy or a consolidated EU text."
 ---
 
 # EU law and Polish implementation

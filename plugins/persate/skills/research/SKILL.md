@@ -1,9 +1,9 @@
 ---
-name: research-studies
-description: Run a Persate cohort study, in which Persate collects a whole population of X posts by tracked public figures, spoken MP statements from a Sejm sitting, recent government drafts (RCL) with their documents or whole Sejm recordings, and a model operated by TypeSafe AI answers the same 1-4 questions for every item. Then count, filter and quote the results, refine them with a follow-up study or extend them with new sources. Use when the user asks about many items at once rather than one ("how did all MPs speak about X in the last sitting", "which posts about Y last week were negative", "which RCL projects affect sector Z", "jak wszyscy posłowie mówili o...", "które wpisy były negatywne").
+name: research
+description: "Research (Badania). Plan a cohort study, check its progress or interpret results. Use when the user asks to apply the same questions to every eligible public item, oceń każdą wypowiedź or sprawdź stan badania. Explain processing and cost before a paid study. Start only on explicit request."
 ---
 
-# Research studies
+# Research
 
 A study answers the same questions for every item in a population; Persate collects the items and rates each passage in the background. For a few known items, use the other skills instead.
 

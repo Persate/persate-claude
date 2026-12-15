@@ -1,6 +1,6 @@
 ---
 name: claim-verification
-description: Verify a claim, public quotation, voting statement or media report about Polish public affairs. Use for sprawdź cytat, zweryfikuj tezę or czy to prawda.
+description: "Verify a claim (Weryfikacja informacji). Verify a public statement, attribution, quotation, vote or media report. Use for sprawdź cytat, zweryfikuj tezę or czy to prawda."
 ---
 
 # Verify a claim

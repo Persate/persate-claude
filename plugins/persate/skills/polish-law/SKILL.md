@@ -1,6 +1,6 @@
 ---
 name: polish-law
-description: Find and read Polish legal acts, current or historical, such as ustawy, rozporządzenia and obwieszczenia in Dziennik Ustaw, Monitor Polski and ministry journals, with their consolidated text (tekst jednolity), amendment history, implementing regulations, citations and Constitutional Tribunal rulings. Use when the user asks what the law says, which act regulates a subject, what changed in an act or what its legal basis is, in English or Polish ("jaka ustawa reguluje", "nowelizacja", "tekst jednolity", "akty wykonawcze").
+description: "Polish law (Prawo polskie). Find acts, implementing regulations, amendments or consolidated texts in Dziennik Ustaw and Monitor Polski. Check the law on a specific date. Use for ustawa, rozporządzenie, tekst jednolity or czy przepis obowiązuje."
 ---
 
 # Polish law
@@ -31,7 +31,7 @@ For a topic UUID use `legislation_get_topic`. For EU obligations and deadlines u
 
 - Name each act by its official Polish title and its ELI or Dz.U./M.P. position, with the source link.
 - Say whether it is in force and whether you quote the original or a consolidated text, with that text's date.
-- Keep what the text says separate from your interpretation. Drafts and Sejm prints are not law; for pending legislation follow the legislative-tracker skill.
+- Keep what the text says separate from your interpretation. Drafts and Sejm prints are not law; for pending legislation follow the legislation skill.
 - If nothing matches, say so and list the searches you ran. An empty result does not prove that no rule exists.
 
 ## Ground rules

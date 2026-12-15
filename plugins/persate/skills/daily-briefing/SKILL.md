@@ -1,6 +1,6 @@
 ---
 name: daily-briefing
-description: Prepare a dated briefing of what happened in Polish politics and law over a day or a short period, covering Sejm and committee sittings, votes, new acts in Dziennik Ustaw and Monitor Polski, new government drafts, ministry publications, the President's decisions, debate on X and the user's own Persate alert matches. Use for "what happened today, yesterday or this week", a morning brief, a weekly summary, "podsumowanie dnia" or "co się wydarzyło w Sejmie".
+description: "Daily briefing (Przegląd dnia). Prepare a morning, daily or weekly summary of Polish public affairs with dated sources. Include matches from the Cockpit (Kokpit) when requested. Use for co się dziś wydarzyło, podsumowanie tygodnia or poranny przegląd."
 ---
 
 # Daily briefing
@@ -16,7 +16,7 @@ Skip any area whose tools are not available.
 1. Parliament: `recordings_daily_briefing` for the most important Sejm events; `legislation_list_votings` with `date_from` and `date_to`; `legislation_list_senate_votings`.
 2. Law and drafts: `legislation_list_recent_acts`, `legislation_list_recent_rcl_projects`, `legislation_list_institution_publications`, and `legislation_search_president_decisions` for recent signatures and vetoes.
 3. Public debate: `public_pulse_search_events` and `public_pulse_trending`.
-4. The user's monitoring: `alerts_list_cockpit_events` for what fired recently, then `alerts_get_alert_events` for alerts worth expanding.
+4. Matches in Cockpit (Kokpit) from Tracker (Monitorowanie): `alerts_list_cockpit_events` for what fired recently, then `alerts_get_alert_events` for alerts worth expanding.
 5. The organization's files, only when the user asks: `events_search_private`.
 
 ## Write the brief

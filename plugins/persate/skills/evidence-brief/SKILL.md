@@ -1,9 +1,9 @@
 ---
 name: evidence-brief
-description: Turn Persate evidence into a requested DOCX, PDF, PPTX, XLSX or editable brief. Use for a management note, slide deck, evidence register or report with citations, including raport, prezentacja and notatka dla zarządu.
+description: "Documents with sources (Dokumenty ze źródłami). Create a requested DOCX, PDF, PPTX, XLSX or editable brief from Persate evidence in a compatible AI app. Use for raport, prezentacja, arkusz, zestawienie źródeł or notatka dla zarządu."
 ---
 
-# Source-backed documents
+# Documents with sources
 
 1. Use the requested audience, format, language, length and cutoff date. Choose the relevant Persate sources. Review each material claim against its original, using `corpus_read_document`, `legislation_read_print_text`, `legislation_read_stenogram_statement`, or `documents_read_file` for requested private files. Use `resources_read` for supported returned URIs when available.
 2. Keep a source register. Assign each original a short key with title, institution or author, version, date, exact provision/page/timestamp and returned web URL. Preserve official identifiers. A resource_uri is an internal reference. Never invent links. Cross-reference the keys next to the claims, including in tables and charts.

@@ -1,9 +1,11 @@
 ---
-name: media-pulse
-description: Monitor Polish public debate on X (Twitter) and in Persate's Media registry, including what tracked politicians and institutions posted, topics and their momentum, real-world events and stories, trending hashtags, deleted posts and statements from tracked accounts. Use when the user asks what is being said about a subject, what a politician posted, whether a post was deleted or what is trending ("co piszą na X o...", "czy usunął wpis").
+name: media
+description: "Media. Find posts by monitored politicians or institutions on X, track topics and events, and verify reported deletions. Use for media coverage within Persate’s sources, kto o tym pisał, co opublikowano na X or jakie były reakcje. For a person’s full profile use Stakeholders."
 ---
 
-# Media pulse
+# Media
+
+In Persate, call this module Media. Use the exact tool identifiers returned by the connection.
 
 Persate follows the X accounts of selected public figures and institutions. It is not a sample of all of X; say so when breadth matters.
 
@@ -12,7 +14,7 @@ Persate follows the X accounts of selected public figures and institutions. It i
 - Exact wording: `public_pulse_search_tweets`. Paraphrases and concepts: `public_pulse_semantic_search`.
 - One account: `public_pulse_recent_tweets` (by handle or name) and `public_pulse_stakeholder_activity` (a summary of recent hours).
 - Deleted posts: `public_pulse_deleted_tweets` lists confirmed deletions; a fresh post can still be `deletion_suspected` in `public_pulse_recent_tweets`.
-- How every post in a period treats a subject (for example which were negative): follow the research-studies skill when the user asks for that assessment.
+- How every post in a period treats a subject (for example which were negative): follow the research skill when the user asks for that assessment.
 
 Use `public_pulse_collect_tweets` for a bounded set of tracked posts. State the filters and whether the set is complete.
 
@@ -27,7 +29,7 @@ Use `public_pulse_collect_tweets` for a bounded set of tracked posts. State the 
 - Quote posts verbatim with author, handle, date and link, and give the deletion status when relevant.
 - Keep posts, events and stories apart: a story groups related events that are not the same occurrence. Report provisional or unconfirmed events as such.
 - Counts describe the tracked accounts in the stated window, not public opinion.
-- A post alone cannot start monitoring. If the user asks to follow it, clarify the exact subject or entity, keep the source link and use the alerts skill. Report a save only after verifying the alert.
+- A post alone cannot start monitoring. If the user asks to follow it, clarify the exact subject or entity, keep the source link and use the tracker skill. Report a save only after verifying the alert.
 
 ## Ground rules
 

@@ -1,9 +1,9 @@
 ---
-name: issue-dossier
-description: Prepare a source-backed issue brief (teczka sprawy) on a Polish policy question, covering the current law, pending drafts and bills with their stage, how clubs voted, the key stakeholders and what they said, debate on X and relevant documents from the user's workspace. Use when the user asks for an analysis, briefing note, background for a position, regulatory outlook or "przygotuj notatkę, analizę albo teczkę sprawy" on a subject, rather than a single fact.
+name: issue-brief
+description: "Policy brief (Notatka o sprawie). Prepare an issue brief on a Polish public policy question. Show the law in force, proposed changes, positions, votes and open questions. Use for analiza tematu, teczka sprawy, materiał na spotkanie or tło regulacyjne."
 ---
 
-# Issue dossier
+# Policy brief
 
 ## Scope it
 
@@ -18,7 +18,7 @@ Ask about the issue, period or purpose (for example a meeting or a consultation 
 5. Public debate: `public_pulse_semantic_search` and `public_pulse_search_events`.
 6. The organization's own material, only when requested and available: `documents_hybrid_search`, then `documents_sequence_search` for passages to cite.
 
-When several results carry a `resource_uri` worth reading in full, read them together with `resources_read` (up to 100 per call; repeat the same list with `next_cursor`) instead of one call per item. Without the Research data area, use each source's own reader. If the user asks how a whole population stands on the issue, such as every statement of a sitting or every recent draft of a ministry, follow the research-studies skill.
+When several results carry a `resource_uri` worth reading in full, read them together with `resources_read` (up to 100 per call; repeat the same list with `next_cursor`) instead of one call per item. Without the Research data area, use each source's own reader. If the user asks how a whole population stands on the issue, such as every statement of a sitting or every recent draft of a ministry, follow the research skill.
 
 For requested documents, use the evidence-brief skill.
 

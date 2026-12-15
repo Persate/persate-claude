@@ -1,9 +1,9 @@
 ---
-name: team-admin
-description: Administer a Persate organization as a workspace administrator. List members and pending invitations, change a member's role, create, rename or delete permission groups, manage group membership, send or revoke invitations, and rename the organization. Use when an administrator asks "invite...", "make X an admin", "add X to the group", "who is in our workspace", "zaproś" or "nadaj uprawnienia administratora".
+name: administration
+description: "Administration (Administracja). Help a Persate administrator inspect organization membership, manage roles or permission groups, change group membership, send or revoke invitations or rename the organization. Use for kto ma dostęp, zaproś do organizacji or zmień uprawnienia."
 ---
 
-# Team administration
+# Administration
 
 These tools work only for workspace administrators; for other users they are absent or refused. Any member can see the member list with `team_directory`.
 

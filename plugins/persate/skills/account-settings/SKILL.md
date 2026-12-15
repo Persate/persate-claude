@@ -1,9 +1,9 @@
 ---
 name: account-settings
-description: Read or change the user's own Persate preferences, such as interface language, theme, Advisor depth and style, and upload and review defaults, review notifications and announcements, mark them read or archive them, and summarize the user's workspace. Use for "change my language to Polish", "switch to dark mode", "show my notifications", "zmień język" or "oznacz jako przeczytane".
+description: "Account and settings (Konto i ustawienia). Read or update the user’s own Persate preferences and review, mark or archive notifications. Use for language, theme, Advisor preferences, workspace summary, zmień język, pokaż powiadomienia or oznacz jako przeczytane."
 ---
 
-# Account settings
+# Account and settings
 
 ## Preferences
 

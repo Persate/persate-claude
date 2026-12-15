@@ -1,9 +1,9 @@
 ---
-name: parliamentary-votes
-description: Analyse Sejm and Senate votes, including the result of a vote, how clubs and individual MPs voted, an MP's or party's record on a subject, attendance and the votes on a bill. Use for questions such as "how did PiS vote on...", "who voted against", "what did the Senate vote on today", "jak głosował poseł X" or "wyniki głosowania nad ustawą".
+name: votes
+description: "Votes (Głosowania). Find Sejm and Senate votes on a bill, amendment or motion. Compare clubs, count absences and abstentions or check how an MP voted. Use for jak głosowali, wynik głosowania or głosy według klubów."
 ---
 
-# Parliamentary votes
+# Votes
 
 ## Pick the entry point
 

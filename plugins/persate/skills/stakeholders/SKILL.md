@@ -1,9 +1,9 @@
 ---
-name: stakeholder-dossier
-description: Build a profile of a Polish politician, official, MP, ministry, regulator, party or other organization from Persate's public data, covering role and biography, recent activity, votes, parliamentary questions, speeches, X posts, contact details and linked acts or matters. Use when the user asks "who is", "what has X been doing", for a stakeholder map or meeting preparation, or "kim jest", "co robi poseł X".
+name: stakeholders
+description: "Stakeholders (Interesariusze). Identify politicians, officials, institutions, regulators or parties. Check roles, public statements, votes and documented relationships. Use for meeting preparation, mapa interesariuszy, kim jest or kto zajmuje się sprawą."
 ---
 
-# Stakeholder dossier
+# Stakeholders
 
 ## Resolve the stakeholder
 

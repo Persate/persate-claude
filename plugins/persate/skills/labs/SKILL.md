@@ -1,9 +1,9 @@
 ---
-name: labs-research
-description: Research the Labs datasets assigned to the user's organization, which are reviewed graphs of companies, state-owned enterprise groups, people and their relationships plus statement collections, each with evidence, research status and dates. Use when the user asks about a Lab, who is connected to whom, a person's or company's dossier, how two entities are linked, statements on a subject over time, or wants a dataset export.
+name: labs
+description: "Labs (Laboratoria). Explore datasets assigned to the organization. Inspect reviewed graphs of people, companies and their relationships or collections of statements. Use for a specific Lab, metodologia, źródła powiązań or dane z laboratorium."
 ---
 
-# Labs research
+# Labs
 
 ## Orient
 

@@ -1,9 +1,9 @@
 ---
-name: dataset-analysis
-description: Inspect or aggregate tables in permitted Persate files. Use for spreadsheet, CSV, dataset, PDF table and numerical comparisons in the workspace, including zestawienie, policz and tabela.
+name: repository-tables
+description: "Repository tables (Tabele w Repozytorium). Inspect and reconcile tables in files the user can access in Persate. Use for spreadsheets, CSV, PDF tables, datasets, policz, sprawdź sumy or wskaż braki w zestawieniu."
 ---
 
-# Persate tables
+# Repository tables
 
 1. Find the requested file via `documents_filename_search` or `files_list_datasets` for previous imports and outputs. Resolve duplicates by version and date before calculating.
 2. Use `files_describe_table` for the table names, exact column names, data types, units, row counts and missing values. If access requires MFA, stop and explain how to reconnect.

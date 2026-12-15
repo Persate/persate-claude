@@ -1,9 +1,9 @@
 ---
 name: institutional-agenda
-description: Research upcoming meetings, consultation windows, ministry work plans and government publications in Poland. Use for kalendarz, terminarz, wykaz prac ministra or a committee schedule.
+description: "Meetings and deadlines (Posiedzenia i terminy). Research upcoming meetings, consultation windows, ministry work plans and government publications in Poland. Use for kalendarz, terminarz, wykaz prac ministra or a committee schedule."
 ---
 
-# Institutional agenda
+# Meetings and deadlines
 
 1. Resolve the Warsaw date window. Start with `legislation_agenda` for planned events and `legislation_minister_work_register` for planned ministerial work. Find notices in `legislation_list_institution_publications`.
 2. Confirm committee details in `legislation_committee_sittings` and use `legislation_committee_members` for current membership only. A committee roster cannot prove attendance.
