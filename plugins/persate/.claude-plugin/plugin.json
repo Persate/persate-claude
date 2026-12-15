@@ -1,7 +1,7 @@
 {
   "name": "persate",
   "displayName": "Persate",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Research Polish law and public affairs with sources. For optional studies, an AI model operated by TypeSafe AI answers questions about each passage. Claude writes the final response.",
   "author": {
     "name": "Persate",

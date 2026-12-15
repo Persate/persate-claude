@@ -16,7 +16,7 @@ For a topic UUID use `legislation_get_topic`. For EU obligations and deadlines u
 ## Read it
 
 4. `legislation_get_act` with an ELI returned by a search: title, in-force flag, promulgation and effective dates.
-5. `legislation_get_act_structure` for the text. Page with `continuation.cursor` until `has_more` is false, reading only the units you need.
+5. `legislation_get_act_structure` for the text. Page with the cursor in the continuation object until `has_more` is false, reading only the units you need.
 6. For the wording in force of an amended act, take the newest text from `legislation_act_consolidated_texts`, then check `legislation_act_amendments` for amendments published after it.
 
 ## Trace changes and context

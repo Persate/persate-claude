@@ -7,7 +7,7 @@ description: "Recordings (Nagrania). Find and verify what was said at a Sejm sit
 
 ## Find the moment
 
-- A statement or argument: `speeches_search` returns speaker-attributed passages with `recording_unid`, `start_sec` and a `recordings://speech/...` resource URI. Filter by speaker or recording when known.
+- A statement or argument: `speeches_search` returns speaker-attributed passages with `recording_unid`, `start_sec` and a resource identifier for the speech. Use the exact identifier returned. Filter by speaker or recording when known.
 - A sitting or meeting: `recordings_search_catalog` (every recording, analyzed or not) or `recordings_list_analyzed` (completed analyses with speaker rosters), then `recordings_get_recording` for its details.
 - Committee context and agendas: `legislation_committee_sittings`.
 - How every statement of a sitting, or of a club's MPs, treats a subject: follow the research skill when the user asks for that assessment.
@@ -17,7 +17,7 @@ For a known recording use `recordings_search_transcript`. Try `recordings_search
 ## Read it
 
 1. `recordings_get_summary` first, for the topics and their timestamps.
-2. `recordings_get_transcript` for the verbatim text, limited to the topic's `start_sec` and `end_sec`; follow `continuation.cursor` while `truncated` is true.
+2. `recordings_get_transcript` for the verbatim text, limited to the topic's `start_sec` and `end_sec`. Follow the cursor in the continuation object while `truncated` is true.
 3. `recordings_get_official_transcript` when the authoritative wording matters. The official stenogram is edited; the analyzed transcript is automatic and can contain recognition or speaker-attribution errors.
 
 A transcript and the official minutes may differ. Identify the version quoted. Check the recording at the cited time before claiming exact spoken wording, or state that only the transcript was checked.

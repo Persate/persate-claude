@@ -8,7 +8,7 @@ description: "Legislation (Legislacja). Follow a Polish proposal from the minist
 ## Identify the matter
 
 - Government drafts: `legislation_search_rcl_projects` (by subject) or `legislation_list_recent_rcl_projects` (newest), then `legislation_get_rcl_project`.
-- Sejm prints: `legislation_search_prints`, then `legislation_get_print`. Print identifiers are term:number, for example `10:2811`. To read what a print says (the bill text and its uzasadnienie), use `legislation_read_print_text` and follow a returned `legislation://document/` URI with `corpus_read_document`.
+- Sejm prints: `legislation_search_prints`, then `legislation_get_print`. Print identifiers are term:number, for example `10:2811`. To read what a print says (the bill text and its uzasadnienie), use `legislation_read_print_text` and pass the returned document resource identifier unchanged to `corpus_read_document`.
 - Whole processes across RCL, Sejm, Senate, President, Tribunal and publication: `legislation_search_processes`, then `legislation_get_process`.
 - What ministries and the Chancellery published on their own sites (consultation notices, draft pages, reports): `legislation_list_institution_publications`.
 - Which of many recent drafts affect a sector or client: follow the research skill when the user asks for an assessment of the whole set.

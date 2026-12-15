@@ -5,7 +5,7 @@ description: "Connect Persate (Połącz Persate). Set up Persate through OAuth, 
 
 # Connect Persate
 
-Persate's MCP server is `https://api.persate.com/mcp`. Connecting starts the host app's OAuth flow: the user signs in to Persate in the browser, completes two-factor authentication if required and approves the connection. A chat message cannot connect the account. Never ask for passwords, authenticator codes or tokens in the conversation.
+Use the Persate connector provided by the plugin. Ask the user to select Connect. They complete OAuth in the browser, sign in to Persate, complete two-factor authentication if required and approve the connection. A chat message cannot connect the account. Never ask for passwords, authenticator codes or tokens in the conversation.
 
 If listed, `persate_guide` returns the available workflow topics. Pass a returned topic for a short guide. It reads no account content.
 
@@ -35,5 +35,3 @@ Company files and administrative changes require a connection approved with two-
 4. A revoked or expired connection needs a new sign-in through the host app.
 
 Do not try to change organization policy, re-register the client or use other tools to get around a refusal.
-
-Setup guide: https://persate.com/docs/mcp

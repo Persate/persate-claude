@@ -28,7 +28,7 @@ Interpretation rules for a question ("quoting an opponent is not endorsement") g
 
 ## Choose the population
 
-Filter by source attributes (dates, sitting, clubs, ministry), not by the expected answer: a keyword filter drops items that concern the subject indirectly. The total cap goes in `sources[].max_items`, never in `arguments`.
+Filter by source attributes (dates, sitting, clubs, ministry), not by the expected answer: a keyword filter drops items that concern the subject indirectly. Set `max_items` on each source, outside its `arguments` object.
 
 | `kind` | `arguments` |
 |---|---|

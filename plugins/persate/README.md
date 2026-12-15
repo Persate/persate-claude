@@ -2,8 +2,6 @@
 
 Research Polish law and public affairs with references to the original sources. Follow a bill from a government draft through Parliament, compare two versions, check a quotation or prepare a brief with a source register. The plugin includes 22 skills and one remote MCP connection.
 
-[Connection guide](https://persate.com/docs/mcp) · [Support](https://persate.com/faq) · [Privacy](https://persate.com/documents/privacy-policy) · [Terms](https://persate.com/documents/terms-of-service)
-
 ## Who answers your questions?
 
 Claude writes the response in your chat. If you request a cohort study, Persate sends your assessment questions, the context you provide and passages from public sources to TypeSafe AI. A separate AI model operated by TypeSafe AI answers those questions for each passage. It returns structured results such as labels and scores. Claude can use those results and the cited passages in its reply.
@@ -12,26 +10,9 @@ A study requires your organization's permission and write access. Assessments ca
 
 If your organization enables AI processing for alert rules, saving a semantic rule can send its name, subjects and conditions to OpenAI and use part of the organization’s quota. Keep confidential details out of those fields.
 
-## Install in Claude Code
+## Connect your Persate account
 
-Run this in Claude Code.
-
-```text
-/plugin install persate --marketplace Persate/persate-claude
-```
-
-If your version requires adding the marketplace separately, run these two commands.
-
-```text
-/plugin marketplace add Persate/persate-claude
-/plugin install persate@persate-claude
-```
-
-Open `/mcp`, choose Persate and sign in on the Persate site. Check the organization, data areas and permissions before granting access.
-
-## Connect in Claude on the web
-
-In **Settings → Connectors**, connect Persate if it is available. To add it yourself, choose **+ Add → Add custom connector**. On Team or Enterprise, an owner uses **Organization settings → Connectors → Add → Custom → Web**. Paste `https://api.persate.com/mcp`, select **Continue**, check the name Persate and choose **OAuth** with **Automatic registration (DCR)**. Select **Add**, then **Connect**. Review the permissions before approving. A URL connection gives you authorized tools. The plugin also includes 22 skills.
+Choose the Persate connector that comes with the plugin. Select **Connect** and complete OAuth in the browser. Check the organization, data areas and permissions before approving access. On a company account, an administrator may need to enable the connector first. If you already have a connection, check which tools are available before starting a task.
 
 ## Try a question
 
@@ -47,7 +28,7 @@ When file creation is available in Claude, ask for a brief or workbook with a so
 
 An active Persate account and organization permission for external MCP are required. The server applies your role, enabled data areas and consent. Company files and administrative changes require a connection approved with two-factor authentication. If a tool requests it, reconnect through Persate. Never share an authenticator code in chat. A read-only connection can gather evidence for a report. Changes to alerts, preferences or membership require write access. Administration also requires an administrator role.
 
-Claude sends tool arguments to Persate and receives the results. A local Claude Code installation may need separate approval from your organization. If a data area is missing, check your permissions and reconnect after any changes.
+Claude sends tool arguments to Persate and receives the results. If a data area is missing, check your permissions and reconnect after any changes.
 
 Sign in through the browser. Keep passwords, tokens and customer data out of configuration files and public issues. This plugin has no local database, executable hooks or background jobs. Revoke a connection in Persate under **Settings → MCP & AI apps**.
 

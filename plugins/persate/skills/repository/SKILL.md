@@ -21,7 +21,7 @@ For tables in files use the repository-tables skill.
 ## Read
 
 1. Confirm relevance with `documents_get_file_summary` or `documents_get_file_metadata`.
-2. Read with `documents_read_file`; continue with `continuation.next_start_seq` or `continuation.cursor` while `truncated` is true.
+2. Read with `documents_read_file`. While `truncated` is true, use the next start sequence or cursor in the continuation object.
 3. Developments in private files over a period: `events_search_private`, then `events_read_private_source` for the original passages.
 
 ## Answer
