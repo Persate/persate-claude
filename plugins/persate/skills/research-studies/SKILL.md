@@ -1,6 +1,6 @@
 ---
 name: research-studies
-description: Run a Persate cohort study, in which Persate collects a whole population of X posts by tracked public figures, spoken MP statements from a Sejm sitting, recent government drafts (RCL) with their documents or whole Sejm recordings, and its assessment model answers the same 1-4 questions for every item. Then count, filter and quote the results, refine them with a follow-up study or extend them with new sources. Use when the user asks about many items at once rather than one ("how did all MPs speak about X in the last sitting", "which posts about Y last week were negative", "which RCL projects affect sector Z", "jak wszyscy posłowie mówili o...", "które wpisy były negatywne").
+description: Run a Persate cohort study, in which Persate collects a whole population of X posts by tracked public figures, spoken MP statements from a Sejm sitting, recent government drafts (RCL) with their documents or whole Sejm recordings, and a model operated by TypeSafe AI answers the same 1-4 questions for every item. Then count, filter and quote the results, refine them with a follow-up study or extend them with new sources. Use when the user asks about many items at once rather than one ("how did all MPs speak about X in the last sitting", "which posts about Y last week were negative", "which RCL projects affect sector Z", "jak wszyscy posłowie mówili o...", "które wpisy były negatywne").
 ---
 
 # Research studies
@@ -9,7 +9,7 @@ A study answers the same questions for every item in a population; Persate colle
 
 ## Before you start
 
-- Start a study only when the user asked for an assessment across many items. Each assessment sends passages and supplied context to the assessment provider and is recorded against the organization. Do not include private material. Never start one speculatively, as a test or as a fallback for an empty search. Ask once if the population or question is unclear.
+- Start a study only when the user asked for an assessment across many items. Before starting, explain that Persate sends the questions, supplied context and public passages to TypeSafe AI. Its model answers the questions for each passage with structured scores or labels. Each assessment can incur charges for the organization. Do not include private material. Never start one speculatively, as a test or as a fallback for an empty search. Ask once if the population or question is unclear.
 - `analysis_start` and `analysis_cancel` need write access. If they are missing or refused, the connection lacks write access or the Research data area (see the connect-persate skill); existing studies stay readable.
 - A connection runs at most 2 studies at a time, an organization 4. On `too_many_active_studies`, wait or ask whether to cancel one.
 - On `assessment_unavailable`, assessments are not available to the organization. Say so; never rate the items one by one yourself instead.

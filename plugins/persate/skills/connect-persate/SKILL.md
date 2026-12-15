@@ -25,6 +25,8 @@ Access is the intersection of the data areas (toolsets) the organization enabled
 
 Changes need write consent (`mcp:write`) and an organization set to read and write; so does starting or cancelling a study, which also needs assessments enabled for the organization. A connection approved as read-only, or before a toolset was enabled, must be reconnected to gain the new access.
 
+Company files and administrative changes require a connection approved with two-factor authentication. For `file_mfa_required` or `grant_step_up_required`, explain that the user needs to approve a new connection through Persate with two-factor authentication. Never ask for a code in chat.
+
 ## Steps
 
 1. If Persate tools are available, name the tool families you can see and what they allow. Do not call data tools only to demonstrate them.

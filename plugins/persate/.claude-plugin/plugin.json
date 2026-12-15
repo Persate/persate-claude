@@ -1,8 +1,8 @@
 {
   "name": "persate",
   "displayName": "Persate",
-  "version": "0.4.0",
-  "description": "Research Polish public affairs and EU law with sources. Compare bills, verify statements, analyse workspace tables and prepare briefs. Manage alerts and team settings with permission.",
+  "version": "0.4.1",
+  "description": "Research Polish law and public affairs with sources. For optional studies, an AI model operated by TypeSafe AI answers questions about each passage. Claude writes the final response.",
   "author": {
     "name": "Persate",
     "url": "https://persate.com"
