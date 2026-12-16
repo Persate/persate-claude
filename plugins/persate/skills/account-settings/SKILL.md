@@ -1,9 +1,9 @@
 ---
 name: account-settings
-description: "Account and settings (Konto i ustawienia). Read or update the user’s own Persate preferences and review, mark or archive notifications. Use for language, theme, Advisor preferences, workspace summary, zmień język, pokaż powiadomienia or oznacz jako przeczytane."
+description: "Account & settings (Konto i ustawienia). Read or update the user’s own Persate preferences and review, mark or archive notifications. Use for language, theme, Advisor preferences, workspace summary, zmień język, pokaż powiadomienia or oznacz jako przeczytane."
 ---
 
-# Account and settings
+# Account & settings
 
 ## Preferences
 

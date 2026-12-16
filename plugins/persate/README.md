@@ -43,7 +43,7 @@ Use Legislation (Legislacja) for the status of a bill. Tracker (Monitorowanie) s
 | `legislation` | Legislation | Legislacja | follow drafts and bills from RCL through the Sejm, Senate, President and Tribunal to publication |
 | `votes` | Votes | Głosowania | analyse Sejm and Senate votes, club positions and MPs' voting records |
 | `stakeholders` | Stakeholders | Interesariusze | profile politicians, officials and institutions |
-| `parliamentary-questions` | Interpellations and questions | Interpelacje i zapytania | find interpellations and written questions and the government's replies |
+| `parliamentary-questions` | Interpellations | Interpelacje | find interpellations and written questions and the government's replies |
 | `recordings` | Recordings | Nagrania | find what was said in plenary sittings, committees and press conferences |
 | `media` | Media | Media | follow public figures' posts on X, topics, events and deletions |
 | `daily-briefing` | Daily briefing | Przegląd dnia | summarize a day or week in Polish politics and law, with your alert matches |
@@ -52,7 +52,7 @@ Use Legislation (Legislacja) for the status of a bill. Tracker (Monitorowanie) s
 | `tracker` | Tracker | Monitorowanie | review alert matches and create, edit, pause or delete alerts |
 | `repository` | Repository | Repozytorium | search, read and quote your organization's files |
 | `labs` | Labs | Laboratoria | explore the research Labs assigned to your organization |
-| `account-settings` | Account and settings | Konto i ustawienia | change your preferences and handle notifications |
+| `account-settings` | Account & settings | Konto i ustawienia | change your preferences and handle notifications |
 | `administration` | Administration | Administracja | manage members, groups and invitations as an administrator |
 | `eu-law` | EU law and Polish implementation | Prawo UE i wdrożenie w Polsce | check CELEX provisions, deadlines and Polish implementation |
 | `institutional-agenda` | Meetings and deadlines | Posiedzenia i terminy | check scheduled meetings, ministry plans and deadlines |
