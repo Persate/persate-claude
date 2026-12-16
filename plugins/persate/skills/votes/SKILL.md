@@ -1,6 +1,6 @@
 ---
 name: votes
-description: "Votes (Głosowania). Find Sejm and Senate votes on a bill, amendment or motion. Compare clubs, count absences and abstentions or check how an MP voted. Use for jak głosowali, wynik głosowania or głosy według klubów."
+description: "Votes (Głosowania). Find Sejm and Senate votes on a bill, amendment or motion. Compare clubs, count non-voters and abstentions or check how an MP voted. Use for jak głosowali, wynik głosowania or głosy według klubów."
 ---
 
 # Votes
@@ -16,8 +16,9 @@ description: "Votes (Głosowania). Find Sejm and Senate votes on a bill, amendme
 ## Read results correctly
 
 - Tell apart the vote on the whole bill (głosowanie nad całością) from amendments, motions to reject and procedural votes, and say which one you report.
-- Club figures use the club an MP belonged to at the time of the vote, not today's affiliation.
+- Use each roll call to identify the club on that date. A current profile can show a different club. Cite the roll call for each result.
 - Give the date, link and totals for votes in favour, against and abstentions. Report non-voters separately. A `PRESENT` code or “nie gł.” alone cannot establish that someone was absent.
+- For an explicit `ABSENT` in a Sejm roll call, report no vote recorded (“nie oddał głosu”). A missing record is a gap in coverage. Neither establishes physical absence or a reason.
 - Check individual rows against the header and club totals. If the Senate printout and club breakdown disagree, cite both and leave the reason open unless the source explains it.
 - Persate stores every vote the Senate publishes for the current term; earlier terms may hold only votes on laws. The ledger in the coverage field records when the Senate site was last checked. If a vote is missing, give that time and describe the gap.
 - Tools cover the current Sejm term unless they report another; state the term when it matters.

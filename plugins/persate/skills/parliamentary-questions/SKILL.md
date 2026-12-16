@@ -5,6 +5,8 @@ description: "Interpellations (Interpelacje). Find parliamentary questions and i
 
 # Interpellations
 
+Open the tab Legislation → Interpellations (Legislacja → Interpelacje). On the consent screen choose Legislation (Legislacja).
+
 ## Find questions
 
 - By subject, or the newest: `legislation_search_questions` with a Polish query (newest first).

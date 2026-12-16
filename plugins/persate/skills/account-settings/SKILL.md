@@ -5,6 +5,8 @@ description: "Account & settings (Konto i ustawienia). Read or update the user�
 
 # Account & settings
 
+On desktop choose Account settings (Ustawienia konta) in the profile menu. On mobile choose Account & settings (Konto i ustawienia). Open Preferences (Preferencje) or Notifications (Powiadomienia) under Settings (Ustawienia). Both use the Workspace (Przestrzeń robocza) consent area.
+
 ## Preferences
 
 1. Read the current values with `workspace_get_preferences`.
@@ -22,7 +24,7 @@ Language `en` or `pl` changes the interface only; documents and sources keep the
 
 - `workspace_summary` gives the organization name, the user's role, the member count and the object counts the user can see.
 
-Passwords, two-factor authentication, sessions, connected apps and roles are not changed through this plugin. Point the user to Persate Settings.
+For passwords, two-factor authentication or sessions, open Security & Privacy (Bezpieczeństwo i prywatność) in Persate. Review connections under MCP & AI apps (MCP i aplikacje AI). These settings cannot be changed through this skill. Role changes require separate administrator access.
 
 ## Changes
 
