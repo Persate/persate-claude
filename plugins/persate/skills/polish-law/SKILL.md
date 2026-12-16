@@ -19,6 +19,8 @@ For a topic UUID use `legislation_get_topic`. For EU obligations and deadlines u
 5. `legislation_get_act_structure` for the text. Page with the cursor in the continuation object until `has_more` is false, reading only the units you need.
 6. For the wording in force of an amended act, take the newest text from `legislation_act_consolidated_texts`, then check `legislation_act_amendments` for amendments published after it.
 
+For effective dates, read the full commencement provision and its exceptions, including any cross-references. Identify the affected articles and dates before naming the earliest date. Check the original text for the initial schedule. If the in-force flag conflicts with the official record, cite the discrepancy and verify the status for the requested date.
+
 ## Trace changes and context
 
 - Amendment and consolidation timeline: `legislation_act_amendment_history`.

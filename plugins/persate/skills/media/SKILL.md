@@ -18,6 +18,8 @@ Persate follows the X accounts of selected public figures and institutions. It i
 
 Use `public_pulse_collect_tweets` for a bounded set of tracked posts. State the filters and whether the set is complete.
 
+A name and affiliation can refer to more than one account. If a handle is missing, use `public_pulse_search_tweets` with the same words and time window. Match `tweet_id` before citing the `handle` field inside `stakeholder`. If the ID is missing or the match is uncertain, report the handle as unconfirmed.
+
 ## Topics, events and trends
 
 - Topics: `public_pulse_list_topics`, then `public_pulse_get_topic` (volume, engagement, most active people) and `public_pulse_topic_tweets`.

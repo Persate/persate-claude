@@ -21,6 +21,8 @@ Check the attachments before describing a print as complete. The combined PDF ca
 
 ## Build the timeline
 
+Distinguish the government work programme number, the project ID in the RCL link and the Cabinet reference (RM). For the last one, check `rclNum` in the official Sejm process record. Cite the source of each identifier. Distinguish the print date from delivery to the Sejm, and the date sent for signature from the date signed.
+
 1. Prefer one call that spans the stages: `legislation_get_process`, `legislation_lifecycle_of_rcl_project` (from a draft forward), `legislation_lifecycle_of_print` (from a print) or `legislation_lifecycle_of_act` (back from a published act).
 2. For several prints use `legislation_print_histories` in one call rather than repeating `legislation_print_history`.
 3. Latest movement: `legislation_process_changes`. Votes on the matter: `legislation_process_votes`.

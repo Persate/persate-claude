@@ -27,7 +27,9 @@ Before saving a new or changed semantic rule, explain that the AI provider may r
 
 ## Edit, pause, delete
 
-- Edit or pause with `alerts_update_alert`, sending only the fields that change (`status` false pauses, true resumes). Resuming requires a valid rule. If the rule is missing, explain what the user needs to review. Read the resulting status and report when it was already set.
+- Find one exact match with `alerts_list_alerts`. If multiple alerts share a name, ask which one. If the current status is unclear, check `alerts_get_alert_details`.
+- For a status-only request, check the current status first. If it already matches, report it and stop without calling `alerts_update_alert`.
+- Use `alerts_update_alert` with the returned ID and only the fields that change (`status` false pauses, true resumes). Verify the result. Resuming requires a valid rule. On `alert_rule_review_required`, stop and explain what the user needs to review.
 - Delete with `alerts_delete_alert` only an alert the user identified. Resolve it with `alerts_list_alerts`; if more than one fits, ask which. Deleting also removes its match history.
 
 ## Changes
